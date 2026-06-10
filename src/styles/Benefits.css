@@ -1,0 +1,36 @@
+.benefits-section {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.benefits-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.benefit-card {
+  background-color: #f4f4f4;
+  padding: 30px 20px;
+  border-radius: 10px;
+  width: 220px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+}
+
+.benefit-card h3 {
+  color: #00704a;
+  margin-bottom: 15px;
+}
+
+.benefit-card p {
+  font-size: 14px;
+  color: #333;
+}

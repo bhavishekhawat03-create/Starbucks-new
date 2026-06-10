@@ -1,0 +1,30 @@
+.cta-section {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #00704a;
+  color: white;
+}
+
+.btn-cta {
+  background-color: #fff;
+  color: #00704a;
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  margin: 20px 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-cta-outline {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin: 20px 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
